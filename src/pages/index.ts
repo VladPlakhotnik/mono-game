@@ -1,0 +1,7 @@
+export { Home } from './Home/Home'
+export { Calendar } from './Calendar'
+export { TaskManager } from './TaskManager/TaskManager'
+export { Shop } from './Shop/Shop'
+export { Games } from './Games'
+export { Board } from './Board/Board'
+export { AvatarBuilder } from './AvatarBuilder/AvatarBuilder'
